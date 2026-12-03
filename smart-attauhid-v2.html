@@ -135,7 +135,7 @@
   <div class="wrap">
     <div class="brand"><div class="mark" aria-hidden="true">S</div><span>Smart At-Tauhid</span></div>
     <h1 id="title">Privacy Policy</h1>
-    <p class="meta" id="effective">Effective date: 8 November 2026</p>
+    <p class="meta" id="effective">Effective date: 3 December 2026</p>
     <div class="langs" role="group" aria-label="Language">
       <button type="button" data-set="en" aria-pressed="true">English</button>
       <button type="button" data-set="bm" aria-pressed="false">Bahasa Melayu</button>
@@ -155,7 +155,7 @@
 
   <div class="summary">
     <ul>
-      <li>We collect only what the app needs to work: your name and email, the school's expense records, and staff attendance scans.</li>
+      <li>We collect only what the app needs to work: your name and email, the school's expense records, and staff attendance scans and leave applications.</li>
       <li>Your location is read <strong>only at the moment a staff member taps Scan</strong> to record attendance, never in the background.</li>
       <li>No advertising, no analytics or tracking tools, and we <strong>never sell</strong> your data.</li>
       <li>Fingerprints and phone PINs stay on your phone. The app never sees or stores them.</li>
@@ -175,10 +175,13 @@
   number and school, together with the name and email of the person who created or changed it and a history of the
   changes.</p>
   <p>An invoice or receipt can be added as a PDF or a photo (shared from another app, picked from files, or taken
-  with the phone's camera). The text on it is read <strong>on the phone itself</strong> to fill in the form. The file
-  is <strong>not uploaded</strong> and is deleted from the phone's temporary storage after use (at the latest within
-  one day). Only a short digital fingerprint (hash) of the file is stored, so the app can warn when the same invoice
-  is entered twice.</p>
+  with the phone's camera). The text on it is recognised <strong>on the phone itself</strong>. That text (not the
+  file) is then sent over an encrypted connection to our own reading service, which picks out the amount, date,
+  invoice number and title to fill in the form. The service <strong>does not store or log</strong> the text and
+  answers only signed-in administrators. Without internet, the phone reads the text by itself. The file is
+  <strong>not uploaded</strong> and is deleted from the phone's temporary storage after use (at the latest within one
+  day). Only a short digital fingerprint (hash) of the file is stored, so the app can warn when the same invoice is
+  entered twice.</p>
 
   <h3>Attendance records (staff)</h3>
   <p>Staff record attendance by scanning the QR code displayed inside the school. For each scan we store:</p>
@@ -192,6 +195,13 @@
   Android, and the app only learns whether it succeeded.</p>
   <p>Super Admins also save the location of each school and its working hours, so scans can be checked against
   them.</p>
+
+  <h3>Leave records (staff)</h3>
+  <p>When a staff member applies for leave, we store the leave type (annual, emergency, sick or maternity), the
+  dates and number of days, and the <strong>reason</strong> if the staff member types one, together with their name,
+  email and schools. When an administrator approves or rejects it, we store the decision, an optional note, when it
+  was made and by whom. Administrators also store each staff member's yearly leave limits. No medical certificate or
+  other file is uploaded.</p>
 
   <h3>Information we do not collect</h3>
   <p>We do not collect contacts, messages, call logs, photos outside the invoices you choose, browsing history,
@@ -213,6 +223,7 @@
     <li>to let registered users sign in and to give each person access only to the schools and screens of their role;</li>
     <li>to keep the school's expense records, with a record of who entered or changed each one;</li>
     <li>to record staff attendance and confirm it was made at the school from the staff member's own phone;</li>
+    <li>to handle staff leave applications and keep track of each staff member's leave balance;</li>
     <li>to produce reports (for example Excel files) that administrators create and share themselves;</li>
     <li>to keep the app secure and prevent misuse.</li>
   </ul>
@@ -222,12 +233,15 @@
   <h2>4. Who can see your information</h2>
   <ul>
     <li><strong>The school's administrators:</strong> Admins see records of their own schools; Super Admins see all
-    schools. Staff see only their own attendance.</li>
+    schools. Staff see only their own attendance and leave.</li>
     <li><strong>Service providers:</strong> data is stored with <strong>Google Firebase</strong> (Firebase
     Authentication and Cloud Firestore), hosted in Google's Singapore region (asia-southeast1). Sign-in, the QR code
     scanner, location and on-device text recognition are provided by Google Play services. Google processes this data
     under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and the
-    <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy terms</a>.</li>
+    <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy terms</a>. The invoice
+    reading service runs on <strong>Cloudflare Workers</strong>, which processes the invoice text only while
+    answering, under the <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare Privacy
+    Policy</a>.</li>
     <li><strong>Legal reasons:</strong> when required by law, or to protect the rights and safety of the school, its
     staff or others.</li>
   </ul>
@@ -245,12 +259,12 @@
   <p>No system is perfectly secure, but we take reasonable steps to protect your information.</p>
 
   <h2>6. How long we keep information</h2>
-  <p>Expense and attendance records are kept for as long as the school needs them for its administration, financial
+  <p>Expense, attendance and leave records are kept for as long as the school needs them for its administration, financial
   and audit records. A deleted expense is marked as deleted rather than erased, so the record of changes stays
   complete. When a person no longer needs access, an administrator deactivates their account. Data is erased on
   request as described below, unless the school must keep it to meet a legal or accounting obligation.</p>
 
-  <h2>7. Your rights and deleting your data</h2>
+  <h2 id="delete-account">7. Your rights and deleting your data</h2>
   <p>You may ask to <strong>see</strong>, <strong>correct</strong> or <strong>delete</strong> your personal data, or
   to have your account removed, in line with Malaysia's Personal Data Protection Act 2010. Send the request from the
   email address you use in the app to
@@ -284,7 +298,7 @@
 
   <div class="summary">
     <ul>
-      <li>Kami hanya mengumpul apa yang diperlukan: nama dan e-mel anda, rekod perbelanjaan sekolah, dan imbasan kehadiran staf.</li>
+      <li>Kami hanya mengumpul apa yang diperlukan: nama dan e-mel anda, rekod perbelanjaan sekolah, serta imbasan kehadiran dan permohonan cuti staf.</li>
       <li>Lokasi anda dibaca <strong>hanya ketika staf menekan Imbas</strong> untuk merekod kehadiran, tidak sekali-kali di latar belakang.</li>
       <li>Tiada iklan, tiada alat analitik atau penjejakan, dan kami <strong>tidak menjual</strong> data anda.</li>
       <li>Cap jari dan PIN telefon kekal dalam telefon anda. Aplikasi tidak melihat atau menyimpannya.</li>
@@ -303,9 +317,12 @@
   <p>Apabila pentadbir merekod perbelanjaan sekolah, kami menyimpan tajuk, jumlah, tarikh, kategori, program, nombor
   invois dan sekolah, bersama nama dan e-mel orang yang membuat atau mengubahnya serta sejarah perubahan.</p>
   <p>Invois atau resit boleh ditambah sebagai PDF atau gambar (dikongsi dari aplikasi lain, dipilih daripada fail,
-  atau diambil dengan kamera telefon). Teks padanya dibaca <strong>dalam telefon itu sendiri</strong> untuk mengisi
-  borang. Fail itu <strong>tidak dimuat naik</strong> dan dipadam daripada storan sementara telefon selepas digunakan
-  (paling lewat dalam satu hari). Hanya cap digital (hash) pendek fail itu disimpan, supaya aplikasi boleh memberi
+  atau diambil dengan kamera telefon). Teks padanya dikenal pasti <strong>dalam telefon itu sendiri</strong>. Teks itu
+  (bukan fail) kemudian dihantar melalui sambungan yang disulitkan ke perkhidmatan bacaan kami sendiri, yang memilih
+  jumlah, tarikh, nombor invois dan tajuk untuk mengisi borang. Perkhidmatan itu <strong>tidak menyimpan atau
+  merekod</strong> teks tersebut dan hanya menjawab pentadbir yang telah log masuk. Tanpa internet, telefon membaca
+  teks itu sendiri. Fail itu <strong>tidak dimuat naik</strong> dan dipadam daripada storan sementara telefon selepas
+  digunakan (paling lewat dalam satu hari). Hanya cap digital (hash) pendek fail itu disimpan, supaya aplikasi boleh memberi
   amaran jika invois yang sama dimasukkan dua kali.</p>
 
   <h3>Rekod kehadiran (staf)</h3>
@@ -320,6 +337,12 @@
   telah didaftarkan. Setiap imbasan juga meminta anda mengesahkan identiti dengan cap jari atau kunci skrin telefon.
   Semakan itu dibuat oleh Android, dan aplikasi hanya diberitahu sama ada ia berjaya.</p>
   <p>Super Admin turut menyimpan lokasi setiap sekolah dan waktu bekerjanya, supaya imbasan boleh disemak.</p>
+
+  <h3>Rekod cuti (staf)</h3>
+  <p>Apabila staf memohon cuti, kami menyimpan jenis cuti (tahunan, kecemasan, sakit atau bersalin), tarikh dan
+  bilangan hari, dan <strong>sebab</strong> jika staf menaipnya, bersama nama, e-mel dan sekolahnya. Apabila pentadbir
+  meluluskan atau menolaknya, kami menyimpan keputusan itu, catatan pilihan, bila ia dibuat dan oleh siapa. Pentadbir
+  juga menyimpan had cuti tahunan setiap staf. Tiada sijil cuti sakit atau fail lain dimuat naik.</p>
 
   <h3>Maklumat yang tidak kami kumpul</h3>
   <p>Kami tidak mengumpul kenalan, mesej, log panggilan, gambar selain invois yang anda pilih, sejarah pelayaran, ID
@@ -341,6 +364,7 @@
     <li>untuk membolehkan pengguna berdaftar log masuk, dan memberi setiap orang akses hanya kepada sekolah dan skrin peranannya;</li>
     <li>untuk menyimpan rekod perbelanjaan sekolah, berserta rekod siapa yang memasukkan atau mengubahnya;</li>
     <li>untuk merekod kehadiran staf dan memastikan ia dibuat di sekolah dari telefon staf itu sendiri;</li>
+    <li>untuk mengurus permohonan cuti staf dan baki cuti setiap staf;</li>
     <li>untuk menghasilkan laporan (contohnya fail Excel) yang dibuat dan dikongsi sendiri oleh pentadbir;</li>
     <li>untuk memastikan aplikasi selamat dan mencegah penyalahgunaan.</li>
   </ul>
@@ -350,12 +374,14 @@
   <h2>4. Siapa yang boleh melihat maklumat anda</h2>
   <ul>
     <li><strong>Pentadbir sekolah:</strong> Admin melihat rekod sekolah mereka sendiri; Super Admin melihat semua
-    sekolah. Staf hanya melihat kehadiran mereka sendiri.</li>
+    sekolah. Staf hanya melihat kehadiran dan cuti mereka sendiri.</li>
     <li><strong>Penyedia perkhidmatan:</strong> data disimpan dengan <strong>Google Firebase</strong> (Firebase
     Authentication dan Cloud Firestore), di rantau Singapura Google (asia-southeast1). Log masuk, pengimbas kod QR,
     lokasi dan pengecaman teks dalam telefon disediakan oleh Google Play services. Google memproses data ini di bawah
     <a href="https://policies.google.com/privacy" rel="noopener">Dasar Privasi Google</a> dan
-    <a href="https://firebase.google.com/support/privacy" rel="noopener">terma privasi Firebase</a>.</li>
+    <a href="https://firebase.google.com/support/privacy" rel="noopener">terma privasi Firebase</a>. Perkhidmatan
+    bacaan invois berjalan di <strong>Cloudflare Workers</strong>, yang memproses teks invois hanya semasa menjawab,
+    di bawah <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Dasar Privasi Cloudflare</a>.</li>
     <li><strong>Sebab undang-undang:</strong> apabila dikehendaki oleh undang-undang, atau untuk melindungi hak dan
     keselamatan sekolah, stafnya atau orang lain.</li>
   </ul>
@@ -374,13 +400,13 @@
   anda.</p>
 
   <h2>6. Berapa lama maklumat disimpan</h2>
-  <p>Rekod perbelanjaan dan kehadiran disimpan selagi diperlukan oleh sekolah untuk rekod pentadbiran, kewangan dan
+  <p>Rekod perbelanjaan, kehadiran dan cuti disimpan selagi diperlukan oleh sekolah untuk rekod pentadbiran, kewangan dan
   audit. Perbelanjaan yang dipadam ditanda sebagai dipadam, bukan dihapuskan, supaya rekod perubahan kekal lengkap.
   Apabila seseorang tidak lagi memerlukan akses, pentadbir akan menyahaktifkan akaunnya. Data dihapuskan atas
   permintaan seperti di bawah, kecuali jika sekolah perlu menyimpannya untuk memenuhi kewajipan undang-undang atau
   perakaunan.</p>
 
-  <h2>7. Hak anda dan pemadaman data</h2>
+  <h2 id="padam-akaun">7. Hak anda dan pemadaman data</h2>
   <p>Anda boleh meminta untuk <strong>melihat</strong>, <strong>membetulkan</strong> atau <strong>memadam</strong>
   data peribadi anda, atau membuang akaun anda, selaras dengan Akta Perlindungan Data Peribadi 2010. Hantar permintaan
   dari alamat e-mel yang anda gunakan dalam aplikasi ke
@@ -416,8 +442,8 @@
   var root = document.documentElement;
   var docs = document.getElementById('docs');
   var text = {
-    en: { title: 'Privacy Policy', effective: 'Effective date: 8 November 2026', lang: 'en' },
-    bm: { title: 'Dasar Privasi', effective: 'Tarikh berkuat kuasa: 8 November 2026', lang: 'ms' }
+    en: { title: 'Privacy Policy', effective: 'Effective date: 3 December 2026', lang: 'en' },
+    bm: { title: 'Dasar Privasi', effective: 'Tarikh berkuat kuasa: 3 Disember 2026', lang: 'ms' }
   };
   function show(lang) {
     if (!text[lang]) lang = 'en';
@@ -431,7 +457,8 @@
     }
     try { localStorage.setItem('sat-privacy-lang', lang); } catch (e) {}
   }
-  var start = location.hash === '#bm' ? 'bm' : null;
+  var hashLang = { '#bm': 'bm', '#padam-akaun': 'bm', '#delete-account': 'en' };
+  var start = hashLang[location.hash] || null;
   if (!start) { try { start = localStorage.getItem('sat-privacy-lang'); } catch (e) {} }
   if (!start) start = (navigator.language || '').toLowerCase().indexOf('ms') === 0 ? 'bm' : 'en';
   show(start);
@@ -439,6 +466,8 @@
   for (var i = 0; i < buttons.length; i++) {
     buttons[i].addEventListener('click', function () { show(this.getAttribute('data-set')); });
   }
+  var target = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null;
+  if (target && target.tagName === 'H2') target.scrollIntoView();
 })();
 </script>
 </body>
