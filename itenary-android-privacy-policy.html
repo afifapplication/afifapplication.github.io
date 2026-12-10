@@ -17,7 +17,7 @@
 
 <h1>Privacy Policy</h1>
 <p class="updated">Itinerary (Android app, package <code>com.masoftware.itenaryandroid</code>)<br>
-Last updated: 9 December 2026</p>
+Last updated: 10 December 2026</p>
 
 <p>This policy explains what information the Itinerary app collects, why, where it is kept, and how you can have it
 deleted. Itinerary is made by MA Software Solution ("we", "us").</p>
@@ -27,14 +27,15 @@ deleted. Itinerary is made by MA Software Solution ("we", "us").</p>
   <li><strong>Your Google account details.</strong> You sign in with Google. Through Firebase Authentication we receive
     your name, email address, profile picture link and a user ID. The app uses your name to greet you and your email
     address to check that your account may use the app.</li>
-  <li><strong>Your plans.</strong> Everything you enter: plan names, dates, types, notes, activities, times, budgets,
-    amounts spent, currencies and whether an activity is done or skipped.</li>
+  <li><strong>Your plans.</strong> Everything you enter: plan names, dates, types, notes, activities, times, locations,
+    budgets, amounts spent, currencies and whether an activity is done or skipped.</li>
   <li><strong>Receipt pictures you attach.</strong> When you save an activity with a receipt photo or PDF, a reduced
     picture of it is stored with that activity, so you can view it later.</li>
   <li><strong>Allowed accounts.</strong> We keep a list of the email addresses that may use the app.</li>
 </ul>
-<p>We do not collect your location, contacts, phone number or any other information on your device. The app has no
-advertising and no analytics or tracking tools.</p>
+<p>The app does not read your phone's location (GPS). An activity's location is only what you type or pick yourself.
+We do not collect your contacts, phone number or any other information on your device. The app has no advertising and
+no analytics or tracking tools.</p>
 
 <h2>2. How receipt reading works</h2>
 <ul>
@@ -50,26 +51,40 @@ advertising and no analytics or tracking tools.</p>
     <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>.</li>
 </ul>
 
-<h2>3. How we use your information</h2>
-<p>Only to run the app for you: to sign you in, keep your plans and receipts in your account and on your devices,
-show your budget against what you spent, and read receipts when you ask. We do not sell your information, use it for
-advertising or share it with anyone except the service providers below.</p>
+<h2>3. How location search works</h2>
+<ul>
+  <li>When you type in an activity's <strong>Location</strong> box, the text you type is sent, over an encrypted
+    connection, to <strong>Photon</strong>, a place-search service run by komoot GmbH using OpenStreetMap data. It
+    answers with matching places so you can pick one.</li>
+  <li>Only the typed text is sent. Your name, email, plans and other activity details are not. Like any website,
+    the service can see your phone's internet (IP) address. See
+    <a href="https://www.komoot.com/privacy">komoot's privacy policy</a>.</li>
+  <li>When you tap an activity's location, the app opens the maps app you choose (for example Google Maps or Waze)
+    with that location. What happens next is covered by that app's own privacy policy.</li>
+</ul>
 
-<h2>4. Where your information is kept</h2>
+<h2>4. How we use your information</h2>
+<p>Only to run the app for you: to sign you in, keep your plans and receipts in your account and on your devices,
+show your budget against what you spent, read receipts and find places when you ask. We do not sell your information,
+use it for advertising or share it with anyone except the service providers below.</p>
+
+<h2>5. Where your information is kept</h2>
 <ul>
   <li><strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore) keeps your account and your plans,
-    activities and receipt pictures. Security rules let only you read or change your own data.</li>
+    activities, locations and receipt pictures. Security rules let only you read or change your own data.</li>
   <li><strong>Your phone</strong> keeps a copy so the app works without internet.</li>
   <li><strong>Cloudflare</strong> runs the receipt-reading service described above. It keeps nothing.</li>
+  <li><strong>komoot (Photon)</strong> receives the text you type in the Location box, as described above. We do not
+    send it anything else.</li>
   <li><strong>Google Play</strong> handles purchases. We never see your card or payment details.</li>
 </ul>
 <p>All information travels over encrypted connections (HTTPS).</p>
 
-<h2>5. Sharing a plan</h2>
+<h2>6. Sharing a plan</h2>
 <p>When you use Share, the app makes an Excel or PDF file of that plan and hands it to the app you choose (for example
 WhatsApp or email). What happens next is up to you and that app.</p>
 
-<h2>6. Keeping and deleting your information</h2>
+<h2>7. Keeping and deleting your information</h2>
 <p>We keep your information while you use the app. You can delete any activity or plan in the app at any time; its
 receipt pictures are deleted with it.</p>
 <p>To delete your account and all its data, email us at
@@ -77,13 +92,13 @@ receipt pictures are deleted with it.</p>
 from the Google account you use in the app, with the subject "Itinerary – delete my account". We will delete your
 account, plans, activities, receipt pictures and your entry on the allowed list within 30 days and confirm by email.</p>
 
-<h2>7. Children</h2>
+<h2>8. Children</h2>
 <p>Itinerary is not meant for children under 13, and we do not knowingly collect information from them.</p>
 
-<h2>8. Changes to this policy</h2>
+<h2>9. Changes to this policy</h2>
 <p>If this policy changes, we will update this page and the date at the top.</p>
 
-<h2>9. Contact</h2>
+<h2>10. Contact</h2>
 <p>MA Software Solution<br>
 Email: <a href="mailto:contact.masoftware@gmail.com">contact.masoftware@gmail.com</a><br>
 Phone: <a href="tel:+60102624117">010-262 4117</a> (+60 10-262 4117)</p>
