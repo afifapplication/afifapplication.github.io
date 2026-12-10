@@ -56,8 +56,9 @@ no analytics or tracking tools.</p>
   <li>When you type in an activity's <strong>Location</strong> box, the text you type is sent, over an encrypted
     connection, to <strong>Photon</strong>, a place-search service run by komoot GmbH using OpenStreetMap data. It
     answers with matching places so you can pick one.</li>
-  <li>Only the typed text is sent. Your name, email, plans and other activity details are not. Like any website,
-    the service can see your phone's internet (IP) address. See
+  <li>Only the typed text is sent, with one map point so that nearby places are listed first: the centre of the
+    places already picked in that plan, or Kuala Lumpur when there are none. Your name, email, plans and other
+    activity details are not sent. Like any website, the service can see your phone's internet (IP) address. See
     <a href="https://www.komoot.com/privacy">komoot's privacy policy</a>.</li>
   <li>When you tap an activity's location, the app opens the maps app you choose (for example Google Maps or Waze)
     with that location. What happens next is covered by that app's own privacy policy.</li>
@@ -74,8 +75,8 @@ use it for advertising or share it with anyone except the service providers belo
     activities, locations and receipt pictures. Security rules let only you read or change your own data.</li>
   <li><strong>Your phone</strong> keeps a copy so the app works without internet.</li>
   <li><strong>Cloudflare</strong> runs the receipt-reading service described above. It keeps nothing.</li>
-  <li><strong>komoot (Photon)</strong> receives the text you type in the Location box, as described above. We do not
-    send it anything else.</li>
+  <li><strong>komoot (Photon)</strong> receives the text you type in the Location box and the map point described
+    above. We do not send it anything else.</li>
   <li><strong>Google Play</strong> handles purchases. We never see your card or payment details.</li>
 </ul>
 <p>All information travels over encrypted connections (HTTPS).</p>
