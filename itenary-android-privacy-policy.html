@@ -17,7 +17,7 @@
 
 <h1>Privacy Policy</h1>
 <p class="updated">Itinerary (Android app, package <code>com.masoftware.itenaryandroid</code>)<br>
-Last updated: 10 December 2026</p>
+Last updated: 11 December 2026</p>
 
 <p>This policy explains what information the Itinerary app collects, why, where it is kept, and how you can have it
 deleted. Itinerary is made by MA Software Solution ("we", "us").</p>
@@ -64,28 +64,43 @@ no analytics or tracking tools.</p>
     with that location. What happens next is covered by that app's own privacy policy.</li>
 </ul>
 
-<h2>4. How we use your information</h2>
-<p>Only to run the app for you: to sign you in, keep your plans and receipts in your account and on your devices,
-show your budget against what you spent, read receipts and find places when you ask. We do not sell your information,
-use it for advertising or share it with anyone except the service providers below.</p>
+<h2>4. How exchange rates work</h2>
+<ul>
+  <li>The plan list shows the total you spent in one currency. To convert amounts in other currencies, the app
+    downloads the day's exchange rates from <strong>Frankfurter</strong>
+    (<a href="https://frankfurter.dev">frankfurter.dev</a>), an open-source service that publishes reference rates
+    from central banks. This happens at most once a day, over an encrypted connection.</li>
+  <li>The request contains no information about you or your plans: it only asks for the rates against the US dollar.
+    Your amounts are converted <strong>on your phone</strong> and are never sent. Like any website, the service can
+    see your phone's internet (IP) address.</li>
+  <li>The rates are kept on your phone, so the total also works without internet.</li>
+</ul>
 
-<h2>5. Where your information is kept</h2>
+<h2>5. How we use your information</h2>
+<p>Only to run the app for you: to sign you in, keep your plans and receipts in your account and on your devices,
+show your budget against what you spent, show your total spent in one currency, read receipts and find places when
+you ask. We do not sell your information, use it for advertising or share it with anyone except the service providers
+below.</p>
+
+<h2>6. Where your information is kept</h2>
 <ul>
   <li><strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore) keeps your account and your plans,
     activities, locations and receipt pictures. Security rules let only you read or change your own data.</li>
-  <li><strong>Your phone</strong> keeps a copy so the app works without internet.</li>
+  <li><strong>Your phone</strong> keeps a copy so the app works without internet, and the latest exchange rates.</li>
   <li><strong>Cloudflare</strong> runs the receipt-reading service described above. It keeps nothing.</li>
   <li><strong>komoot (Photon)</strong> receives the text you type in the Location box and the map point described
     above. We do not send it anything else.</li>
+  <li><strong>Frankfurter</strong> receives only the request for the day's exchange rates described above. We do not
+    send it anything else.</li>
   <li><strong>Google Play</strong> handles purchases. We never see your card or payment details.</li>
 </ul>
 <p>All information travels over encrypted connections (HTTPS).</p>
 
-<h2>6. Sharing a plan</h2>
+<h2>7. Sharing a plan</h2>
 <p>When you use Share, the app makes an Excel or PDF file of that plan and hands it to the app you choose (for example
 WhatsApp or email). What happens next is up to you and that app.</p>
 
-<h2>7. Keeping and deleting your information</h2>
+<h2>8. Keeping and deleting your information</h2>
 <p>We keep your information while you use the app. You can delete any activity or plan in the app at any time; its
 receipt pictures are deleted with it.</p>
 <p>To delete your account and all its data, email us at
@@ -93,13 +108,13 @@ receipt pictures are deleted with it.</p>
 from the Google account you use in the app, with the subject "Itinerary – delete my account". We will delete your
 account, plans, activities, receipt pictures and your entry on the allowed list within 30 days and confirm by email.</p>
 
-<h2>8. Children</h2>
+<h2>9. Children</h2>
 <p>Itinerary is not meant for children under 13, and we do not knowingly collect information from them.</p>
 
-<h2>9. Changes to this policy</h2>
+<h2>10. Changes to this policy</h2>
 <p>If this policy changes, we will update this page and the date at the top.</p>
 
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p>MA Software Solution<br>
 Email: <a href="mailto:contact.masoftware@gmail.com">contact.masoftware@gmail.com</a><br>
 Phone: <a href="tel:+60102624117">010-262 4117</a> (+60 10-262 4117)</p>
