@@ -135,7 +135,7 @@
   <div class="wrap">
     <div class="brand"><div class="mark" aria-hidden="true">S</div><span>Smart At-Tauhid</span></div>
     <h1 id="title">Privacy Policy</h1>
-    <p class="meta" id="effective">Effective date: 3 December 2026</p>
+    <p class="meta" id="effective">Effective date: 25 December 2026</p>
     <div class="langs" role="group" aria-label="Language">
       <button type="button" data-set="en" aria-pressed="true">English</button>
       <button type="button" data-set="bm" aria-pressed="false">Bahasa Melayu</button>
@@ -156,7 +156,7 @@
   <div class="summary">
     <ul>
       <li>We collect only what the app needs to work: your name and email, the school's expense records, and staff attendance scans and leave applications.</li>
-      <li>Your location is read <strong>only at the moment a staff member taps Scan</strong> to record attendance, never in the background.</li>
+      <li>Your location is read <strong>only when you tap a button</strong>: Scan, to record staff attendance, or "Guna lokasi semasa" (use current location), when a Super Admin sets a school's location. It is never read in the background.</li>
       <li>No advertising, no analytics or tracking tools, and we <strong>never sell</strong> your data.</li>
       <li>Fingerprints and phone PINs stay on your phone. The app never sees or stores them.</li>
     </ul>
@@ -194,7 +194,9 @@
   scan also asks you to confirm your identity with the phone's fingerprint or screen lock. That check is done by
   Android, and the app only learns whether it succeeded.</p>
   <p>Super Admins also save the location of each school and its working hours, so scans can be checked against
-  them.</p>
+  them. To set a school's location, a Super Admin taps "Guna lokasi semasa" (use current location) while at the
+  school. The phone's <strong>precise location</strong> at that moment is saved as the school's location. The name and
+  email of the Super Admin who last saved the school's settings are stored too.</p>
 
   <h3>Leave records (staff)</h3>
   <p>When a staff member applies for leave, we store the leave type (annual, emergency, sick or maternity), the
@@ -211,8 +213,9 @@
   <h2>2. Permissions the app uses</h2>
   <ul>
     <li><strong>Internet and network state:</strong> to sign in and to save and sync records.</li>
-    <li><strong>Location (precise and approximate):</strong> requested the first time a staff member scans for
-    attendance, and used only during a scan. Administrators who never scan are not asked.</li>
+    <li><strong>Location (precise and approximate):</strong> asked for only when a staff member scans for
+    attendance or a Super Admin sets a school's location, and read only at that moment. You allow it with the location
+    button shown in the app or with Android's own prompt. Other administrators are not asked.</li>
     <li><strong>Camera:</strong> the app does not hold the camera permission. Photos of receipts are taken with the
     phone's own camera app, and QR codes are read by Google Play services' code scanner, only when you tap the
     button.</li>
@@ -299,7 +302,7 @@
   <div class="summary">
     <ul>
       <li>Kami hanya mengumpul apa yang diperlukan: nama dan e-mel anda, rekod perbelanjaan sekolah, serta imbasan kehadiran dan permohonan cuti staf.</li>
-      <li>Lokasi anda dibaca <strong>hanya ketika staf menekan Imbas</strong> untuk merekod kehadiran, tidak sekali-kali di latar belakang.</li>
+      <li>Lokasi anda dibaca <strong>hanya apabila anda menekan butang</strong>: Imbas, untuk merekod kehadiran staf, atau "Guna lokasi semasa", apabila Super Admin menetapkan lokasi sekolah. Lokasi tidak sekali-kali dibaca di latar belakang.</li>
       <li>Tiada iklan, tiada alat analitik atau penjejakan, dan kami <strong>tidak menjual</strong> data anda.</li>
       <li>Cap jari dan PIN telefon kekal dalam telefon anda. Aplikasi tidak melihat atau menyimpannya.</li>
     </ul>
@@ -336,7 +339,10 @@
   <p>Maklumat ini digunakan untuk memastikan imbasan dibuat di sekolah, menggunakan telefon staf itu sendiri yang
   telah didaftarkan. Setiap imbasan juga meminta anda mengesahkan identiti dengan cap jari atau kunci skrin telefon.
   Semakan itu dibuat oleh Android, dan aplikasi hanya diberitahu sama ada ia berjaya.</p>
-  <p>Super Admin turut menyimpan lokasi setiap sekolah dan waktu bekerjanya, supaya imbasan boleh disemak.</p>
+  <p>Super Admin turut menyimpan lokasi setiap sekolah dan waktu bekerjanya, supaya imbasan boleh disemak. Untuk
+  menetapkan lokasi sekolah, Super Admin menekan "Guna lokasi semasa" ketika berada di sekolah itu. <strong>Lokasi
+  tepat</strong> telefon pada saat itu disimpan sebagai lokasi sekolah. Nama dan e-mel Super Admin yang kali terakhir
+  menyimpan tetapan sekolah itu turut disimpan.</p>
 
   <h3>Rekod cuti (staf)</h3>
   <p>Apabila staf memohon cuti, kami menyimpan jenis cuti (tahunan, kecemasan, sakit atau bersalin), tarikh dan
@@ -352,8 +358,9 @@
   <h2>2. Kebenaran yang digunakan</h2>
   <ul>
     <li><strong>Internet dan status rangkaian:</strong> untuk log masuk serta menyimpan dan menyegerakkan rekod.</li>
-    <li><strong>Lokasi (tepat dan anggaran):</strong> diminta kali pertama staf mengimbas kehadiran, dan digunakan
-    hanya semasa imbasan. Pentadbir yang tidak mengimbas tidak akan diminta.</li>
+    <li><strong>Lokasi (tepat dan anggaran):</strong> diminta hanya apabila staf mengimbas kehadiran atau
+    Super Admin menetapkan lokasi sekolah, dan dibaca pada saat itu sahaja. Anda membenarkannya dengan butang lokasi
+    yang dipaparkan dalam aplikasi atau dengan gesaan Android sendiri. Pentadbir lain tidak akan diminta.</li>
     <li><strong>Kamera:</strong> aplikasi tidak memegang kebenaran kamera. Gambar resit diambil dengan aplikasi
     kamera telefon, dan kod QR dibaca oleh pengimbas kod Google Play services, hanya apabila anda menekan
     butang.</li>
@@ -442,8 +449,8 @@
   var root = document.documentElement;
   var docs = document.getElementById('docs');
   var text = {
-    en: { title: 'Privacy Policy', effective: 'Effective date: 3 December 2026', lang: 'en' },
-    bm: { title: 'Dasar Privasi', effective: 'Tarikh berkuat kuasa: 3 Disember 2026', lang: 'ms' }
+    en: { title: 'Privacy Policy', effective: 'Effective date: 25 December 2026', lang: 'en' },
+    bm: { title: 'Dasar Privasi', effective: 'Tarikh berkuat kuasa: 25 Disember 2026', lang: 'ms' }
   };
   function show(lang) {
     if (!text[lang]) lang = 'en';
