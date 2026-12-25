@@ -249,14 +249,14 @@
   <div class="hero">
     <div class="icon"><img src="assets/img/solatinsight_logo.png" alt="Solat Insight logo"></div>
     <h1><span class="app-name">Solat Insight</span> Privacy Policy</h1>
-    <div class="meta">Developed by MASoftware &nbsp;•&nbsp; Effective Date: August 27, 2026</div>
+    <div class="meta">Developed by MASoftware &nbsp;•&nbsp; Effective Date: December 25, 2026</div>
   </div>
 
   <div class="container">
 
     <div class="tldr">
       <span class="label">TL;DR</span>
-      <p>🔒 Your prayer records, settings, and history stay on your device. We use your location only to show accurate prayer times, and we never sell or share your data with advertisers.</p>
+      <p>🔒 Your prayer records, settings, and history are stored on your device, not on our servers. We use only your approximate location, and only to show accurate prayer times. We never sell your data or share it with advertisers.</p>
     </div>
 
     <div class="card">
@@ -266,70 +266,82 @@
 
     <div class="card">
       <h2><span class="num">2</span> Location Data</h2>
-      <p>The app may request access to your device's location to:</p>
+      <p>With your permission, the app uses your device's <strong>approximate location</strong> to:</p>
       <ul>
         <li>Determine your nearest official JAKIM prayer zone (for users in Malaysia), or</li>
-        <li>Calculate prayer times directly from your coordinates (for users outside Malaysia)</li>
+        <li>Calculate prayer times from your approximate coordinates and show the name of your area (for users outside Malaysia)</li>
       </ul>
-      <p>Your location is processed <strong>only on your device</strong> to work out prayer times. It is never stored on our servers, logged, or shared with any third party. Location access is entirely optional — you can deny it and select your prayer zone manually instead at any time from within the app.</p>
+      <p>From version 1.1.0, the app does not request your precise location. It does not request access to your location in the background.</p>
+      <p>Your prayer zone and prayer times are worked out <strong>on your device</strong>. If you are outside Malaysia, the app also passes your approximate coordinates to your phone's geocoding service, which may send them to its provider (such as Google) to look up the name of your area.</p>
+      <p>We do not receive, store, or log your location. Location access is entirely optional. You can deny it and select your prayer zone manually at any time from within the app.</p>
     </div>
 
     <div class="card">
       <h2><span class="num">3</span> Prayer Time Data</h2>
-      <p>To show accurate, up-to-date prayer schedules, the app sends your selected zone code to a prayer time provider (JAKIM e-Solat data, accessed via api.waktusolat.app). Only the zone code is sent — no personal information, device identifiers, or precise location is included in this request.</p>
+      <p>To show accurate, up-to-date prayer schedules in Malaysia, the app sends your prayer zone code to a prayer time provider (JAKIM e-Solat data, accessed via api.waktusolat.app). The app does not include your name, device identifiers, or coordinates in this request. As with any internet connection, the provider can see your IP address.</p>
     </div>
 
     <div class="card">
       <h2><span class="num">4</span> Data Stored On Your Device</h2>
-      <p>The following information is saved locally on your device only, in a private on-device database:</p>
+      <p>The following information is saved in the app's private storage on your device:</p>
       <div class="table-wrap">
         <table>
           <tr><th>Data</th><th>Purpose</th></tr>
           <tr><td>Prayer tracking records</td><td>Marked as done, missed, or excused</td></tr>
           <tr><td>Qada (missed prayer) records</td><td>Track and log make-up prayers</td></tr>
+          <tr><td>Tracking start date</td><td>Know when your prayer history begins</td></tr>
           <tr><td>Selected prayer zone / location mode</td><td>Show your correct prayer times</td></tr>
+          <tr><td>Reminder settings</td><td>Send the prayer reminders you choose</td></tr>
           <tr><td>Language &amp; theme preference</td><td>Personalize the app's appearance</td></tr>
           <tr><td>Cached prayer schedules</td><td>Allow the app to work offline</td></tr>
         </table>
       </div>
-      <p style="margin-top:14px;">This data is never transmitted to us or to any third party. It stays on your device and is permanently deleted if you uninstall the app or clear its app data.</p>
+      <p style="margin-top:14px;">The app does not send your prayer records or settings to us. Uninstalling the app or clearing its app data deletes this information from your device.</p>
+      <p><strong>Android backup:</strong> if backup is turned on in your phone's settings, Android may save a copy of the app's data to your own Google Account so that it can be restored later. We cannot access that copy. You can turn backup off, or delete existing backups, through your phone or Google Account settings.</p>
     </div>
 
     <div class="card">
-      <h2><span class="num">5</span> Third-Party Services</h2>
+      <h2><span class="num">5</span> Reminders and Notifications</h2>
+      <p>If you allow notifications, the app can remind you of prayer times. On some Android versions, you can also allow "Alarms &amp; reminders" so that reminders arrive at the exact time. Reminders are scheduled on your device, and are set again after your phone restarts. No reminder information is sent to us.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="num">6</span> Third-Party Services</h2>
       <p>The app relies on the following external services to function:</p>
       <ul>
-        <li><strong>JAKIM e-Solat / api.waktusolat.app</strong> — provides official Malaysian prayer time data</li>
-        <li><strong>Device location &amp; geocoding services</strong> — provided by your phone's operating system, used to detect your location and, where relevant, a readable place name</li>
+        <li><strong>JAKIM e-Solat / api.waktusolat.app</strong> — provides official Malaysian prayer time data. It receives your prayer zone code</li>
+        <li><strong>Device location &amp; geocoding services</strong> — provided through your phone's operating system (such as Google). They are used to find your approximate location and, outside Malaysia, a readable place name</li>
       </ul>
+      <p>These services handle data under their own privacy policies.</p>
     </div>
 
     <div class="card">
-      <h2><span class="num">6</span> What We Don't Do</h2>
+      <h2><span class="num">7</span> What We Don't Do</h2>
       <ul>
-        <li><span class="badge">No accounts</span> We do not require sign-up, and we do not collect your name, email, or phone number</li>
+        <li><span class="badge">No accounts</span> We do not require sign-up, and the app does not ask for your name, email, or phone number</li>
         <li><span class="badge">No ads</span> We do not show advertisements or use ad networks</li>
         <li><span class="badge">No analytics/tracking</span> We do not use analytics SDKs, behavioral tracking, or device fingerprinting</li>
-        <li><span class="badge">No data sale</span> We do not sell, rent, or share your data with any third party</li>
+        <li><span class="badge">No data sale</span> We do not sell or rent your data, or share it for advertising. The only data the app passes to external services is described in sections 2, 3, and 6</li>
       </ul>
     </div>
 
     <div class="card">
-      <h2><span class="num">7</span> Children's Privacy</h2>
-      <p>Solat Insight is suitable for general audiences and is not specifically directed at children. We do not knowingly collect personal information from children. Since the app does not collect personal identifiers from any user, no such data is knowingly collected from children either.</p>
+      <h2><span class="num">8</span> Children's Privacy</h2>
+      <p>Solat Insight is suitable for general audiences and is not specifically directed at children. We do not knowingly collect personal information from children.</p>
     </div>
 
     <div class="card">
-      <h2><span class="num">8</span> Your Choices</h2>
+      <h2><span class="num">9</span> Your Choices</h2>
       <ul>
         <li>You may deny or revoke location permission at any time via your device settings</li>
         <li>You may select your prayer zone manually instead of using automatic location</li>
-        <li>You may delete all locally stored data by uninstalling the app or clearing its app data</li>
+        <li>You may turn off notifications, or "Alarms &amp; reminders" access, at any time via your device settings</li>
+        <li>You may delete the data stored on your device by uninstalling the app or clearing its app data. Any Android backup is managed separately, as described in section 4</li>
       </ul>
     </div>
 
     <div class="card">
-      <h2><span class="num">9</span> Policy Updates</h2>
+      <h2><span class="num">10</span> Policy Updates</h2>
       <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with a revised effective date. Continued use of the app after changes are posted constitutes acceptance of the updated policy.</p>
     </div>
 
@@ -338,7 +350,7 @@
   <div class="container" style="margin-top: -4px;">
     <div class="card contact-card">
       <h2 style="justify-content:center;"><span class="num" style="background:rgba(255,255,255,0.15); color:#fff;">✉</span> Questions?</h2>
-      <p>Have a question about this Privacy Policy or how Solat Insight handles your data?</p>
+      <p>Have a question about this Privacy Policy or how Solat Insight handles your data? If you email us, we use your email address and message only to reply to you.</p>
       <a class="email-btn" href="mailto:contact.masoftware@gmail.com">contact.masoftware@gmail.com</a>
     </div>
   </div>
