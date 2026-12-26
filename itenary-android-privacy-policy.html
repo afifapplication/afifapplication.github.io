@@ -8,43 +8,52 @@
   body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #171C1F; max-width: 760px; margin: 0 auto; padding: 24px 20px 48px; }
   h1 { font-size: 1.8em; margin-bottom: 0.2em; }
   h2 { font-size: 1.2em; margin-top: 1.8em; }
+  h3 { font-size: 1em; margin: 1.4em 0 0.4em; }
   .updated { color: #40484C; margin-top: 0; }
   li { margin-bottom: 0.4em; }
   a { color: #00677F; }
+  .box { background: #E3F3F7; border-left: 4px solid #00677F; border-radius: 6px; padding: 12px 16px; }
+  .button { display: inline-block; background: #00677F; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 24px; font-weight: 600; }
 </style>
 </head>
 <body>
 
 <h1>Privacy Policy</h1>
 <p class="updated">Itinerary (Android app, package <code>com.masoftware.itenaryandroid</code>)<br>
-Last updated: 11 December 2026</p>
+Last updated: 26 December 2026</p>
 
 <p>This policy explains what information the Itinerary app collects, why, where it is kept, and how you can have it
 deleted. Itinerary is made by MA Software Solution ("we", "us").</p>
 
+<p class="box"><strong>Want to delete your account?</strong> See the steps in
+<a href="#delete-account">Delete your account and data</a>. You don't need the app installed.</p>
+
 <h2>1. Information we collect</h2>
 <ul>
   <li><strong>Your Google account details.</strong> You sign in with Google. Through Firebase Authentication we receive
-    your name, email address, profile picture link and a user ID. The app uses your name to greet you and your email
-    address to check that your account may use the app.</li>
-  <li><strong>Your plans.</strong> Everything you enter: plan names, dates, types, notes, activities, times, locations,
-    budgets, amounts spent, currencies and whether an activity is done or skipped.</li>
+    your name, email address, profile picture link and a user ID. The app uses your name to greet you, your user ID to
+    keep your plans separate from other people's, and your email address to know which account is yours when you ask us
+    to delete it.</li>
+  <li><strong>Your plans.</strong> Everything you enter: plan names, dates, types, notes, activities, activity types,
+    times, locations, budgets, amounts spent, currencies, whether an activity is done or skipped, and your
+    checklists.</li>
   <li><strong>Receipt pictures you attach.</strong> When you save an activity with a receipt photo or PDF, a reduced
     picture of it is stored with that activity, so you can view it later.</li>
-  <li><strong>Allowed accounts.</strong> We keep a list of the email addresses that may use the app.</li>
+  <li><strong>An older list of allowed accounts.</strong> Versions 1.0 and 1.1 of the app worked only for email
+    addresses on a list we kept. Newer versions do not use this list.</li>
 </ul>
-<p>The app does not read your phone's location (GPS). An activity's location is only what you type or pick yourself.
-We do not collect your contacts, phone number or any other information on your device. The app has no advertising and
-no analytics or tracking tools.</p>
+<p>The app does not read your phone's location (GPS), not even for the day map. An activity's location is only what you
+type or pick yourself. We do not collect your contacts, phone number or any other information on your device. The app
+has no advertising and no analytics or tracking tools.</p>
 
 <h2>2. How receipt reading works</h2>
 <ul>
-  <li>The text on a receipt is recognised <strong>on your phone</strong>, using Google ML Kit. The picture is not sent
-    anywhere for this.</li>
-  <li>Only the recognised text lines are sent, over an encrypted connection, to our receipt-reading service (run on
-    Cloudflare). It answers with the total, date and shop name it finds. It <strong>does not store or log</strong> the
-    text.</li>
-  <li>To answer only you, the service checks your sign-in and that your email is on the allowed list.</li>
+  <li>The text on a receipt is recognised <strong>on your phone</strong>, using Google ML Kit. The picture or PDF is not
+    sent anywhere for this.</li>
+  <li>Only the text is sent, over an encrypted connection, to our receipt-reading service (run on Cloudflare), together
+    with today's date and, for a PDF, the day the PDF was made. It answers with the total, date and shop name it finds.
+    It <strong>does not store or log</strong> the text.</li>
+  <li>The service answers only people who are signed in to the app, so it checks your sign-in.</li>
   <li>Google ML Kit itself sends Google technical information for diagnostics and usage analytics. According to Google,
     this covers things such as device model and Android version, the app's name and version, performance figures and
     error codes. See
@@ -64,7 +73,21 @@ no analytics or tracking tools.</p>
     with that location. What happens next is covered by that app's own privacy policy.</li>
 </ul>
 
-<h2>4. How exchange rates work</h2>
+<h2>4. How the day map works</h2>
+<ul>
+  <li>When you open the map of a day, the map pictures are downloaded, over an encrypted connection, from
+    <strong>OpenFreeMap</strong> (<a href="https://openfreemap.org">openfreemap.org</a>), a free map service run by
+    Hyperknot Software Kft. using OpenStreetMap data.</li>
+  <li>Like any website, the service can see your phone's internet (IP) address, and which area of the map is being
+    viewed: usually where that day's places are. Your name, email, plans and activities are not sent. The numbered pins
+    and the line between them are drawn <strong>on your phone</strong>. See
+    <a href="https://openfreemap.org/privacy/">OpenFreeMap's privacy policy</a>.</li>
+  <li>The downloaded map pictures are kept on your phone for a while, so the same area opens faster.</li>
+  <li>When you tap <strong>Open route in Google Maps</strong>, that day's places (their map points, or the text you
+    typed) are handed to Google Maps in time order. What happens next is covered by Google's own privacy policy.</li>
+</ul>
+
+<h2>5. How exchange rates work</h2>
 <ul>
   <li>The plan list shows the total you spent in one currency. To convert amounts in other currencies, the app
     downloads the day's exchange rates from <strong>Frankfurter</strong>
@@ -76,45 +99,84 @@ no analytics or tracking tools.</p>
   <li>The rates are kept on your phone, so the total also works without internet.</li>
 </ul>
 
-<h2>5. How we use your information</h2>
+<h2>6. How we use your information</h2>
 <p>Only to run the app for you: to sign you in, keep your plans and receipts in your account and on your devices,
-show your budget against what you spent, show your total spent in one currency, read receipts and find places when
-you ask. We do not sell your information, use it for advertising or share it with anyone except the service providers
-below.</p>
+show your budget against what you spent, show your total spent in one currency, read receipts, find places and show
+a day on a map when you ask. We do not sell your information, use it for advertising or share it with anyone except
+the service providers below.</p>
 
-<h2>6. Where your information is kept</h2>
+<h2>7. Where your information is kept</h2>
 <ul>
   <li><strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore) keeps your account and your plans,
-    activities, locations and receipt pictures. Security rules let only you read or change your own data.</li>
-  <li><strong>Your phone</strong> keeps a copy so the app works without internet, and the latest exchange rates.</li>
+    activities, locations, checklists and receipt pictures. Security rules stop other people who use the app from
+    reading or changing your data.</li>
+  <li><strong>Your phone</strong> keeps a copy so the app works without internet, the latest exchange rates, and map
+    pictures you looked at.</li>
   <li><strong>Cloudflare</strong> runs the receipt-reading service described above. It keeps nothing.</li>
   <li><strong>komoot (Photon)</strong> receives the text you type in the Location box and the map point described
     above. We do not send it anything else.</li>
+  <li><strong>OpenFreeMap</strong> receives only the requests for map pictures described above. We do not send it
+    anything else.</li>
   <li><strong>Frankfurter</strong> receives only the request for the day's exchange rates described above. We do not
     send it anything else.</li>
   <li><strong>Google Play</strong> handles purchases. We never see your card or payment details.</li>
 </ul>
 <p>All information travels over encrypted connections (HTTPS).</p>
 
-<h2>7. Sharing a plan</h2>
-<p>When you use Share, the app makes an Excel or PDF file of that plan and hands it to the app you choose (for example
-WhatsApp or email). What happens next is up to you and that app.</p>
+<h2>8. Sharing a plan or an activity</h2>
+<p>Nothing is shared until you do it yourself. When you share a <strong>plan</strong>, the app makes an Excel or PDF file
+of that plan and hands it to the app you choose (for example WhatsApp or email).</p>
+<p>When you share an <strong>activity</strong>, the app writes a message with the activity's name, day and time, its
+place with a Google Maps link, the plan's name and which day of the plan it is, and a link to this app on Google Play.
+You see the message first and can change it. Your budget, amounts spent, notes and receipts are never put in it.</p>
+<p>What happens next is up to you and the app you choose.</p>
 
-<h2>8. Keeping and deleting your information</h2>
-<p>We keep your information while you use the app. You can delete any activity or plan in the app at any time; its
-receipt pictures are deleted with it.</p>
-<p>To delete your account and all its data, email us at
-<a href="mailto:contact.masoftware@gmail.com?subject=Itinerary%20-%20delete%20my%20account">contact.masoftware@gmail.com</a>
-from the Google account you use in the app, with the subject "Itinerary – delete my account". We will delete your
-account, plans, activities, receipt pictures and your entry on the allowed list within 30 days and confirm by email.</p>
+<h2 id="delete-account">9. Delete your account and data</h2>
+<p>You can ask us to delete your Itinerary account and everything in it, from the app or from this page.</p>
 
-<h2>9. Children</h2>
+<h3>From the app (version 1.5 or newer)</h3>
+<ol>
+  <li>Open Itinerary. On <strong>My Plans</strong>, tap the menu (⋮) at the top right.</li>
+  <li>Tap <strong>Delete account</strong>, then <strong>Write the email</strong>.</li>
+  <li>Your email app opens with the request already written. Send it from the Google account you use in Itinerary, so we
+    know it is you.</li>
+</ol>
+
+<h3>Without the app</h3>
+<ol>
+  <li>Write an email to <a href="mailto:contact.masoftware@gmail.com?subject=Itinerary%20%E2%80%93%20delete%20my%20account&amp;body=Please%20delete%20my%20Itinerary%20account%20and%20all%20its%20data.">contact.masoftware@gmail.com</a>
+    with the subject "Itinerary – delete my account", or tap the button below.</li>
+  <li>Send it from the Google account you use in Itinerary, so we know it is you.</li>
+</ol>
+<p><a class="button" href="mailto:contact.masoftware@gmail.com?subject=Itinerary%20%E2%80%93%20delete%20my%20account&amp;body=Please%20delete%20my%20Itinerary%20account%20and%20all%20its%20data.">Write the email</a></p>
+
+<h3>What is deleted</h3>
+<ul>
+  <li>Your account: name, email address, profile picture link and user ID</li>
+  <li>All your plans, activities, places, budgets, amounts spent and notes</li>
+  <li>Your activity types and checklists</li>
+  <li>Your receipt pictures</li>
+  <li>Your email address on the older list of allowed accounts, if it is there</li>
+</ul>
+<p>We delete all of it within <strong>30 days</strong> and write back to you when it is done. We keep none of it. It
+can't be undone, so share your plans as Excel or PDF first if you want a copy. What you bought on Google Play is kept by
+Google, not by us.</p>
+
+<h3>Delete only some of your data</h3>
+<p>You can delete any activity or plan in the app yourself, at any time, without deleting your account. Its receipt
+pictures and checklist are deleted with it.</p>
+
+<h3>How long we keep your information</h3>
+<p>We keep it until you delete it or ask us to delete your account. Removing the app from your phone does not delete your
+account.</p>
+
+<h2>10. Children</h2>
 <p>Itinerary is not meant for children under 13, and we do not knowingly collect information from them.</p>
 
-<h2>10. Changes to this policy</h2>
+<h2>11. Changes to this policy</h2>
 <p>If this policy changes, we will update this page and the date at the top.</p>
 
-<h2>11. Contact</h2>
+<h2>12. Contact</h2>
 <p>MA Software Solution<br>
 Email: <a href="mailto:contact.masoftware@gmail.com">contact.masoftware@gmail.com</a><br>
 Phone: <a href="tel:+60102624117">010-262 4117</a> (+60 10-262 4117)</p>
